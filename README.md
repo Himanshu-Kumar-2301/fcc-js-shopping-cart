@@ -1,6 +1,6 @@
 # Shopping Cart
 
-A shopping cart module.
+An interactive JavaScript shopping cart app that allows users to add, update, and remove items. This project demonstrates object‑oriented programming with Classes, CRUD operations, localStorage persistence, and responsive UI design.
 
 ---
 
@@ -20,15 +20,19 @@ A shopping cart module.
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot.gif)
 
 ---
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Create items**: Add products to the cart with name, price, and quantity.
+- **Read items**: Display all cart items dynamically from localStorage.
+- **Update items**: Edit quantities or product details directly in the cart.
+- **Delete items**: Remove products instantly with delete functionality.
+- **Persistent storage**: Saves cart data using localStorage, so it remains after page reloads.
+- **Object‑oriented design**: Uses JavaScript Classes for cart and item management.
+- **Responsive design**: Works seamlessly across desktop and mobile browsers.
 
 ---
 
@@ -63,8 +67,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add product categories and filtering.
+- Implement checkout flow with total price calculation.
+- Add drag‑and‑drop functionality for cart management.
+- Enhance accessibility with ARIA labels and keyboard navigation.
 
 ## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights skills in **object‑oriented programming with Classes, CRUD operations, localStorage persistence, and interactive UI design**. It serves as a practical example of building a shopping cart system with real‑world applications.
